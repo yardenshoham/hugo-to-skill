@@ -6,7 +6,7 @@ require (
 	github.com/go-git/go-git/v5 v5.19.1
 	github.com/gohugoio/hugo v0.164.0
 	github.com/spf13/afero v1.15.0
-	github.com/spf13/cast v1.10.0
+	github.com/spf13/cast v1.11.0
 	github.com/spf13/cobra v1.10.2
 )
 
